@@ -1,0 +1,5 @@
+SOLUTIONS
+1. For base 30, any length, and digits {0, 4, 6, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 22, 24, 25, 26, 27, 28}, there are no prime numbers. This is because all numbers formed with these digits will be even or divisible by 3 or 5.
+2. For base 6, length 7, and digits {1, 5} there are 128 numbers checked, of which 34 are prime numbers (about 26.5%).
+3. For base 2, length 3, and digits {1}, all 1 number checked (which is 7 in decimal) is prime. We can do a similar trick with other primes (e.g. 31 == 11111 in base 2, 13 == 111 in base 3, 31 == 111 in base 5, 53 == 333 in base 4).
+BONUS: I don't know! I have not been able to find an example with more than one allowed digit. My guess is that infinitely many such examples exist (with arbitrarily many allowed digits), but they are rare. If you have an example (with multiple allowed digits), a proof, or a disproof of my guess, please let me know!
